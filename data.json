@@ -1,122 +1,122 @@
 {
-    "timestamp": "2026-12-19T11:52:33.502110+09:00",
-    "total_score": 82.0,
-    "overall_signal": "BUY",
+    "timestamp": "2026-12-20T11:34:35.640489+09:00",
+    "total_score": 85.0,
+    "overall_signal": "STRONG_BUY",
     "market": {
-        "current_price_usd": 45702.63,
-        "onchain_price_usd": 45702.63,
-        "wma_200_usd": 68537.22,
-        "wma_ratio": 0.6668293519929754
+        "current_price_usd": 47129.74,
+        "onchain_price_usd": 47129.74,
+        "wma_200_usd": 68554.2,
+        "wma_ratio": 0.687481438044642
     },
     "sentiment": {
-        "value": 12,
+        "value": 13,
         "classification": "Extreme Fear"
     },
     "onchain": {
         "mvrv_z_score": {
-            "value": -0.1081,
+            "value": -0.1048,
             "score": 10,
             "weight": 0.25,
             "signal": "STRONG_BUY"
         },
         "reserve_risk": {
-            "value": 0.0003359702,
+            "value": 0.0003454207,
             "score": 10,
             "weight": 0.2,
             "signal": "STRONG_BUY"
         },
         "sth_sopr": {
-            "value": 0.9959,
-            "score": 5,
+            "value": 0.9915,
+            "score": 6,
             "weight": 0.15,
             "signal": "NEUTRAL"
         },
         "puell_multiple": {
-            "value": 0.7034,
+            "value": 0.7679,
             "score": 7,
             "weight": 0.15,
             "signal": "BUY"
         },
         "funding_rate": {
-            "value": 3.01e-06,
-            "score": 6,
+            "value": -1.782e-05,
+            "score": 7,
             "weight": 0.15,
-            "signal": "NEUTRAL"
+            "signal": "BUY"
         },
         "wma_ratio": {
-            "value": 0.6668293519929754,
+            "value": 0.687481438044642,
             "score": 10,
             "weight": 0.1,
             "signal": "STRONG_BUY"
         },
-        "realized_cap": 1002569261835.66
+        "realized_cap": 1002318148843.09
     },
     "cycle": {
-        "cycle_score": 99.3,
-        "base_score": 96.77,
+        "cycle_score": 98.5,
+        "base_score": 95.95,
         "confluence_bonus": 2.5,
         "confluence": 4,
         "signal": "STRONG_BUY",
         "phase": "DEEP_VALUE",
         "indicators": {
             "reserve_risk": {
-                "value": 0.0003359702,
+                "value": 0.0003454207,
                 "score": 10,
                 "weight": 0.3
             },
             "wma_ratio": {
-                "value": 0.6668293356332341,
+                "value": 0.6874814053118247,
                 "score": 10,
                 "weight": 0.26
             },
             "mvrv_z": {
-                "value": -0.1081,
+                "value": -0.1048,
                 "score": 10,
                 "weight": 0.2
             },
             "puell": {
-                "value": 0.7034,
-                "score": 8.354,
+                "value": 0.7679,
+                "score": 7.951,
                 "weight": 0.18
             },
             "mayer": {
-                "value": 0.6587688550567024,
-                "score": 9.559,
+                "value": 0.6806331610402395,
+                "score": 9.395,
                 "weight": 0.06
             }
         },
         "engine": "A",
         "accumulation": {
-            "score": 99.3,
-            "base_score": 96.77,
+            "score": 98.5,
+            "base_score": 95.95,
             "confluence_bonus": 2.5,
             "confluence": 4,
             "signal": "STRONG_BUY",
             "phase": "DEEP_VALUE",
             "indicators": {
                 "reserve_risk": {
-                    "value": 0.0003359702,
+                    "value": 0.0003454207,
                     "score": 10,
                     "weight": 0.3
                 },
                 "wma_ratio": {
-                    "value": 0.6668293356332341,
+                    "value": 0.6874814053118247,
                     "score": 10,
                     "weight": 0.26
                 },
                 "mvrv_z": {
-                    "value": -0.1081,
+                    "value": -0.1048,
                     "score": 10,
                     "weight": 0.2
                 },
                 "puell": {
-                    "value": 0.7034,
-                    "score": 8.354,
+                    "value": 0.7679,
+                    "score": 7.951,
                     "weight": 0.18
                 },
                 "mayer": {
-                    "value": 0.6587688550567024,
-                    "score": 9.559,
+                    "value": 0.6806331610402395,
+                    "score": 9.395,
                     "weight": 0.06
                 }
             }
@@ -126,7 +126,7 @@
             "phase": "LOW_RISK",
             "signal": "HOLD",
             "g": 0.0,
-            "P": 0.7,
+            "P": 0.8,
             "pi_score": 0.0,
             "adapt": 0.0,
             "abs_band": 0.0,
@@ -134,14 +134,14 @@
             "rel_score": 0.0,
             "rel_gate": false,
             "rel_driven": false,
-            "P_dev": 0.5,
+            "P_dev": 0.8,
             "exit_stage": "WATCH",
             "exit_armed": false,
             "exit_execute": false,
-            "ma30w": 69436.0,
-            "price_vs_ma30w": 0.658
+            "ma30w": 69300.0,
+            "price_vs_ma30w": 0.68
         },
-        "net": 99.3,
+        "net": 98.5,
         "combined_phase": "DEEP_VALUE",
         "combined_phase_base": "DEEP_VALUE",
         "combined_phase_raw": "DEEP_VALUE",
@@ -155,11 +155,11 @@
         }
     },
     "capital_flow": {
-        "cfs": 8.9,
+        "cfs": 29.7,
         "state": "OUTFLOW",
         "components": {
-            "stbl": 12.0,
-            "prem": 10.0,
+            "stbl": 18.0,
+            "prem": 56.0,
             "rc": 0.0
         },
         "history": [
@@ -177,7 +177,7 @@
             },
             {
                 "d": "2024-06-07",
-                "cfs": 7.4
+                "cfs": 7.5
             },
             {
                 "d": "2024-06-14",
@@ -189,7 +189,7 @@
             },
             {
                 "d": "2024-06-28",
-                "cfs": 11.7
+                "cfs": 11.8
             },
             {
                 "d": "2024-07-05",
@@ -197,39 +197,39 @@
             },
             {
                 "d": "2024-07-12",
-                "cfs": 14.9
+                "cfs": 15.0
             },
             {
                 "d": "2024-07-19",
-                "cfs": 18.1
+                "cfs": 18.2
             },
             {
                 "d": "2024-07-26",
-                "cfs": 20.8
+                "cfs": 20.9
             },
             {
                 "d": "2024-08-02",
-                "cfs": 21.1
+                "cfs": 21.2
             },
             {
                 "d": "2024-08-09",
-                "cfs": 24.6
+                "cfs": 24.8
             },
             {
                 "d": "2024-08-16",
-                "cfs": 23.7
+                "cfs": 23.8
             },
             {
                 "d": "2024-08-23",
-                "cfs": 34.0
+                "cfs": 34.1
             },
             {
                 "d": "2024-08-30",
-                "cfs": 40.2
+                "cfs": 40.3
             },
             {
                 "d": "2024-09-06",
-                "cfs": 35.8
+                "cfs": 36.0
             },
             {
                 "d": "2024-09-13",
@@ -237,7 +237,7 @@
             },
             {
                 "d": "2024-09-20",
-                "cfs": 15.7
+                "cfs": 15.8
             },
             {
                 "d": "2024-09-27",
@@ -245,7 +245,7 @@
             },
             {
                 "d": "2024-10-04",
-                "cfs": 16.9
+                "cfs": 17.0
             },
             {
                 "d": "2024-10-11",
@@ -265,7 +265,7 @@
             },
             {
                 "d": "2024-11-08",
-                "cfs": 37.2
+                "cfs": 37.3
             },
             {
                 "d": "2024-11-15",
@@ -277,7 +277,7 @@
             },
             {
                 "d": "2024-11-29",
-                "cfs": 77.0
+                "cfs": 77.1
             },
             {
                 "d": "2024-12-06",
@@ -289,19 +289,19 @@
             },
             {
                 "d": "2024-12-20",
-                "cfs": 77.8
+                "cfs": 77.7
             },
             {
                 "d": "2024-12-27",
-                "cfs": 79.1
+                "cfs": 79.0
             },
             {
                 "d": "2025-01-03",
-                "cfs": 68.8
+                "cfs": 68.7
             },
             {
                 "d": "2025-01-10",
-                "cfs": 58.8
+                "cfs": 58.9
             },
             {
                 "d": "2025-01-17",
@@ -309,15 +309,15 @@
             },
             {
                 "d": "2025-01-24",
-                "cfs": 69.8
+                "cfs": 69.7
             },
             {
                 "d": "2025-01-31",
-                "cfs": 76.8
+                "cfs": 76.7
             },
             {
                 "d": "2025-02-07",
-                "cfs": 81.0
+                "cfs": 80.9
             },
             {
                 "d": "2025-02-14",
@@ -325,11 +325,11 @@
             },
             {
                 "d": "2025-02-21",
-                "cfs": 60.1
+                "cfs": 60.0
             },
             {
                 "d": "2025-02-28",
-                "cfs": 47.6
+                "cfs": 47.7
             },
             {
                 "d": "2025-03-07",
@@ -341,15 +341,15 @@
             },
             {
                 "d": "2025-03-21",
-                "cfs": 32.5
+                "cfs": 32.6
             },
             {
                 "d": "2025-03-28",
-                "cfs": 40.8
+                "cfs": 40.9
             },
             {
                 "d": "2025-04-04",
-                "cfs": 41.9
+                "cfs": 42.0
             },
             {
                 "d": "2025-04-11",
@@ -357,7 +357,7 @@
             },
             {
                 "d": "2025-04-18",
-                "cfs": 13.1
+                "cfs": 13.2
             },
             {
                 "d": "2025-04-25",
@@ -369,15 +369,15 @@
             },
             {
                 "d": "2025-05-09",
-                "cfs": 30.2
+                "cfs": 30.3
             },
             {
                 "d": "2025-05-16",
-                "cfs": 29.5
+                "cfs": 29.6
             },
             {
                 "d": "2025-05-23",
-                "cfs": 32.3
+                "cfs": 32.4
             },
             {
                 "d": "2025-05-30",
@@ -389,7 +389,7 @@
             },
             {
                 "d": "2025-06-13",
-                "cfs": 32.0
+                "cfs": 32.1
             },
             {
                 "d": "2025-06-20",
@@ -405,11 +405,11 @@
             },
             {
                 "d": "2025-07-11",
-                "cfs": 34.0
+                "cfs": 34.1
             },
             {
                 "d": "2025-07-18",
-                "cfs": 39.4
+                "cfs": 39.5
             },
             {
                 "d": "2025-07-25",
@@ -441,7 +441,7 @@
             },
             {
                 "d": "2025-09-12",
-                "cfs": 45.1
+                "cfs": 45.2
             },
             {
                 "d": "2025-09-19",
@@ -709,24 +709,24 @@
             },
             {
                 "d": "2026-12-25",
-                "cfs": 8.8
+                "cfs": 29.2
             }
         ],
         "engine": "CFS"
     },
     "phase_map": {
-        "generated_at": "2026-12-19T02:48:55.753263+00:00",
+        "generated_at": "2026-12-20T02:30:59.307241+00:00",
         "halving": {
             "months_since": 32.0,
             "next_in_months": 16.0,
             "since_date": "2024-04-20"
         },
         "realized_cap": {
-            "value": 1002569261836.0,
-            "slope_90d_pct": -6.23
+            "value": 1002318148843.0,
+            "slope_90d_pct": -6.33
         },
         "nupl": {
-            "value": -0.0702,
+            "value": -0.0679,
             "zone": "항복",
             "caption": "극도의 공포 — 역사적 바닥권"
         }
